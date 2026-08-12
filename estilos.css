@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-body: #fef8ec;        /* Blanco crema cálido */
+    --bg-card: #ffffff;        /* Blanco limpio para la tarjeta */
+    --bg-time: #fff4d6;        /* Amarillo suave huevo / mantequilla */
+    --primary-green: #2e6f40;   /* Verde espinaca fresco */
+    --accent-red: #d93829;      /* Rojo tomate cherry */
+    --text-dark: #2c221e;       /* Tostado oscuro para títulos */
+    --text-muted: #5c4a3e;      /* Tostado suave para cuerpo de texto */
+    --border-color: #f0e2ce;    /* Tono suave para separadores */
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    padding: 2.5rem 1rem;
+    color: var(--text-dark);
+}
+
+
+.container {
+    background-color: var(--bg-card);
+    padding: 2.5rem;
+    max-width: 720px;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(92, 74, 62, 0.08);
+}
+
+
+figure img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.title {
+    margin: 1.5rem 0 1rem 0;
+    font-style: italic;
+    color: var(--text-dark);
+    font-size: 1.8rem;
+    transition: color 0.3s ease;
+}
+
+.title:hover {
+    color: var(--primary-green);
+}
+
+.title::after {
+    content: " 🥖🥚";
+}
+
+.paragraph {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.subtitle {
+    font-size: 1.35rem;
+    color: var(--primary-green);
+    margin-bottom: 1rem;
+}
+
+
+.preparation-time {
+    background-color: var(--bg-time);
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    border-left: 5px solid var(--accent-red);
+    margin-bottom: 1.8rem;
+}
+
+.preparation-time h3 {
+    color: var(--accent-red);
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+
+.preparation-time ul {
+    list-style-position: inside;
+    line-height: 1.8;
+    color: var(--text-muted);
+}
+
+
+.ingredients-list {
+    list-style: none; 
+    padding-left: 0;
+}
+
+.ingredients-list li {
+    padding: 0.4rem 0;
+    line-height: 1.6;
+    color: var(--text-muted);
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+
+.container-instructions ol {
+    padding-left: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-muted);
+}
+
+ol li {
+    margin-bottom: 0.9rem;
+}
+
+ol li::marker {
+    color: var(--accent-red);
+    font-weight: bold;
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background: var(--border-color);
+    margin: 2rem 0;
+}
+
+
+.container-nutrition p {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+table tr:last-child {
+    border-bottom: none;
+}
+
+table td {
+    padding: 0.8rem 0.5rem;
+    color: var(--text-muted);
+}
+
+.celda {
+    text-align: right;
+    color: var(--accent-red);
+    font-weight: bold;
+}
